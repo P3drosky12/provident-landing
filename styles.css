@@ -1,0 +1,362 @@
+/* === RESET & BASE === */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    color: #1a1a2e;
+    background: #ffffff;
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 24px;
+}
+
+/* === FACEBOOK BAR === */
+.fb-bar {
+    background: #f0f2f5;
+    padding: 10px 24px;
+    border-bottom: 1px solid #ddd;
+}
+
+.fb-bar-inner {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.fb-logo {
+    background: #1877f2;
+    color: white;
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    font-size: 16px;
+}
+
+.fb-text {
+    color: #65676b;
+    font-size: 13px;
+}
+
+/* === HERO === */
+.hero {
+    padding: 60px 0;
+    background: linear-gradient(135deg, #f8fffe 0%, #e8f5e9 100%);
+}
+
+.hero .container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    align-items: center;
+}
+
+.badge {
+    display: inline-block;
+    background: #00a651;
+    color: white;
+    padding: 6px 16px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-size: 42px;
+    font-weight: 800;
+    line-height: 1.2;
+    margin-bottom: 16px;
+    color: #1a1a2e;
+}
+
+.highlight {
+    color: #00a651;
+}
+
+.subtitle {
+    font-size: 18px;
+    color: #4a4a4a;
+    margin-bottom: 30px;
+}
+
+.features {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-bottom: 32px;
+}
+
+.feature {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 15px;
+    color: #333;
+}
+
+.feature-icon {
+    font-size: 20px;
+}
+
+/* === CTA BUTTON === */
+.cta-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    background: #25d366;
+    color: white;
+    padding: 18px 36px;
+    border-radius: 50px;
+    font-size: 18px;
+    font-weight: 700;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 20px rgba(37, 211, 102, 0.4);
+}
+
+.cta-button:hover {
+    background: #1fba59;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 25px rgba(37, 211, 102, 0.5);
+}
+
+.wa-icon {
+    width: 24px;
+    height: 24px;
+}
+
+.cta-note {
+    margin-top: 12px;
+    font-size: 13px;
+    color: #666;
+}
+
+/* === PHONE MOCKUP === */
+.hero-image {
+    display: flex;
+    justify-content: center;
+}
+
+.phone-mockup {
+    background: #1a1a2e;
+    border-radius: 36px;
+    padding: 12px;
+    width: 300px;
+    box-shadow: 0 20px 60px rgba(0,0,0,0.2);
+}
+
+.phone-screen {
+    background: #0b141a;
+    border-radius: 28px;
+    padding: 20px 14px;
+    min-height: 400px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.chat-bubble {
+    padding: 10px 14px;
+    border-radius: 12px;
+    font-size: 13px;
+    max-width: 85%;
+    line-height: 1.4;
+}
+
+.chat-bubble.bot {
+    background: #1f2c34;
+    color: #e9edef;
+    align-self: flex-start;
+    border-bottom-left-radius: 4px;
+}
+
+.chat-bubble.user {
+    background: #005c4b;
+    color: #e9edef;
+    align-self: flex-end;
+    border-bottom-right-radius: 4px;
+}
+
+.chat-bubble p {
+    margin-bottom: 6px;
+}
+
+.chat-bubble p:last-child {
+    margin-bottom: 0;
+}
+
+/* === STEPS === */
+.steps {
+    padding: 80px 0;
+    background: white;
+}
+
+.steps h2 {
+    text-align: center;
+    font-size: 32px;
+    font-weight: 700;
+    margin-bottom: 50px;
+    color: #1a1a2e;
+}
+
+.steps-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px;
+}
+
+.step {
+    text-align: center;
+    padding: 30px 20px;
+}
+
+.step-number {
+    width: 50px;
+    height: 50px;
+    background: #00a651;
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 22px;
+    font-weight: 700;
+    margin: 0 auto 16px;
+}
+
+.step h3 {
+    font-size: 18px;
+    margin-bottom: 8px;
+    color: #1a1a2e;
+}
+
+.step p {
+    color: #666;
+    font-size: 14px;
+}
+
+/* === TRUST === */
+.trust {
+    padding: 60px 0;
+    background: #f8f9fa;
+}
+
+.trust-items {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px;
+    text-align: center;
+}
+
+.trust-item {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.trust-number {
+    font-size: 36px;
+    font-weight: 800;
+    color: #00a651;
+}
+
+.trust-label {
+    font-size: 14px;
+    color: #666;
+}
+
+/* === FOOTER === */
+footer {
+    padding: 30px 0;
+    background: #1a1a2e;
+    color: #aaa;
+    text-align: center;
+    font-size: 13px;
+}
+
+footer .disclaimer {
+    margin-top: 8px;
+    font-size: 11px;
+    color: #666;
+}
+
+/* === FLOATING WA BUTTON === */
+.floating-wa {
+    position: fixed;
+    bottom: 24px;
+    right: 24px;
+    width: 60px;
+    height: 60px;
+    background: #25d366;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 4px 20px rgba(37, 211, 102, 0.5);
+    transition: transform 0.3s ease;
+    z-index: 1000;
+}
+
+.floating-wa:hover {
+    transform: scale(1.1);
+}
+
+.floating-wa svg {
+    width: 32px;
+    height: 32px;
+    color: white;
+}
+
+/* === RESPONSIVE === */
+@media (max-width: 768px) {
+    .hero .container {
+        grid-template-columns: 1fr;
+        gap: 40px;
+        text-align: center;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .features {
+        align-items: center;
+    }
+
+    .hero-image {
+        order: -1;
+    }
+
+    .phone-mockup {
+        width: 260px;
+    }
+
+    .steps-grid {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .trust-items {
+        grid-template-columns: 1fr;
+        gap: 24px;
+    }
+
+    .cta-button {
+        padding: 16px 28px;
+        font-size: 16px;
+    }
+}
